@@ -1,0 +1,191 @@
+/* =======================
+   Global Styles
+======================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    text-align: center;
+    background: linear-gradient(to right,#ffecd2, #fcb69f);
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Center Layout */
+center {
+    display: flex;  
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Headings */
+h1 {
+    background: linear-gradient(90deg,#ff6a00,#ee0979);
+    color: aliceblue;
+    padding: 20px 50px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255,105,97,0.5);
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+    margin-top: 30px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #4a148c;
+    margin-top: 10px;
+    background: #fbe9e7;
+    padding: 8px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 70%;
+    margin: 30px auto;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    background: linear-gradient(90deg, #ee0079,#ff6a00);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+table tr:nth-child(even) {
+    background-color: #fff4e6;
+}
+
+table tr:nth-child(odd) {
+    background-color: #ee0079;
+    color: white;
+}
+
+table tr:hover {
+    background-color: #ffe0b2;
+    transition: all 0.3s ease;
+    transform: scale(1.01);
+}
+
+/* Paragraphs */
+p {
+    width: 80%;
+    margin: 20px auto;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Buttons / Links */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+    color: #f1f1f1;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0px 4px 10px rgba(161,140,209,0.5);
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background: linear-gradient(90deg, #fbc2eb,#a18cd1);
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(161,140,209,0.6);
+}
+
+/* =======================
+   Tablet Styles (<=1024px)
+======================= */
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 2rem;
+        padding: 18px 40px;
+    }
+    h2 {
+        font-size: 1.2rem;
+        padding: 6px 15px;
+    }
+    table {
+        width: 90%;
+    }
+    td, th {
+        font-size: 15px;
+        padding: 10px;
+    }
+    a {
+        padding: 10px 22px;
+        font-size: 15px;
+    }
+    p {
+        width: 90%;
+        font-size: 15px;
+    }
+}
+
+/* =======================
+   Mobile Styles (<=768px)
+======================= */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem !important;
+        padding: 15px 20px !important;
+    }
+    h2 {
+        font-size: 1rem !important;
+        padding: 5px 10px !important;
+    }
+    table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+        font-size: 14px;
+    }
+    td, th {
+        padding: 8px;
+    }
+    a {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    p {
+        width: 95%;
+        font-size: 14px;
+        padding: 10px;
+    }
+    center, .wrapper {
+        padding: 10px;
+    }
+}

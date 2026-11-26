@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="feedback makeover.css">
+</head>
+<body>
+    <div class="container">
+        <form class="feedback-form">
+            <h1>We Value Your Feedback</h1>
+
+            <div class="form-group">
+                <input type="text" id="name" name="name" required>
+                <label for="name">Your Name</label>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" name="email" required>
+                <label for="email">Your Email</label>
+            </div>
+
+            <div class="form-group">
+                <select id="rating" name="rating" required>
+                    <option value="" disabled selected></option>
+                    <option value="1">1 - Poor</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="3">3 - Good</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="5">5 - Excellent</option>
+                </select>
+                <label for="rating">Rating</label>
+            </div>
+
+            <div class="form-group">
+                <textarea id="comments" name="comments" required></textarea>
+                <label for="comments">Your Comments</label>
+            </div>
+
+            <button type="submit">Send Feedback</button>
+        </form>
+    </div>
+</body>
+</html>
